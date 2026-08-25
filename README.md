@@ -2,8 +2,6 @@
 
 Python • Tableau • Machine Learning • Customer Analytics
 
-![Churn Rate](images/churn_rate.png)
-
 ## Project overview
 
 This project analyzes customer behavior to understand churn risk in an e-commerce business. The work combines data
@@ -49,8 +47,6 @@ The original Tableau packaged workbook is available in:
 
 `tableau/Churn_Visualization.twbx`
 
-For a recruiter-facing portfolio, publish the workbook to Tableau Public and replace this line with your public URL:
-
 **Tableau Public:** `ADD_YOUR_TABLEAU_PUBLIC_LINK_HERE`
 
 ## Repository structure
@@ -84,11 +80,3 @@ For a recruiter-facing portfolio, publish the workbook to Tableau Public and rep
 - Feature importance analysis
 - Data visualization
 - Business interpretation and storytelling
-
-## Academic project context
-
-This project originated as a team assignment in the Data Analytics for Business program at St. Clair College.
-The original team included Jatin Saini, Asbin Ghimire, and Chetan Jivanbhai Yadav.
-
-This repository is a portfolio refresh curated by Jatin Saini. The code structure, documentation, and presentation
-have been reorganized for recruiter-facing use. Original team credit is retained, and student ID numbers have been removed.
