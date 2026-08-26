@@ -23,8 +23,6 @@ associated with churn.
 - Customer attributes include tenure, login device, payment method, satisfaction, complaints, order activity,
   days since last order, and cashback.
 
-See [DATA_SOURCE.md](DATA_SOURCE.md) for attribution and license details.
-
 ## Key findings
 
 - Overall churn rate: **16.8%**.
@@ -47,7 +45,7 @@ The original Tableau packaged workbook is available in:
 
 `tableau/Churn_Visualization.twbx`
 
-**Tableau Public:** `ADD_YOUR_TABLEAU_PUBLIC_LINK_HERE`
+**Tableau Public:**
 
 ## Repository structure
 
